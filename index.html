@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1E151A" />
+  <title>Selabee Spa | Luxury Spa, Nail Bar & Aesthetics in Ho, Ghana</title>
+  <meta name="description" content="Selabee Spa — Ho's 5.0★ rated luxury spa, nail bar and aesthetics studio. Full-body massages, clinical facials, acrylic nail artistry and bridal pampering at FM Junction, Police Depot, Ho." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ TOP INFO BAR ============ -->
+  <div class="info-bar">
+    <div class="container info-bar-inner">
+      <span class="info-item">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>
+        FM Junction, Police Depot, Ho
+      </span>
+      <span class="info-dot">•</span>
+      <span class="info-item">5.0★ Rated Luxury Spa &amp; Nail Bar</span>
+      <span class="info-dot">•</span>
+      <a class="info-item info-phone" href="tel:+233248478499">Appointments: 024 847 8499</a>
+    </div>
+  </div>
+
+  <!-- ============ STICKY NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Selabee Spa home">
+        <span class="brand-mark">✦</span>
+        <span class="brand-name">SELABEE <em>SPA</em></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#menu" data-filter="massage">Spa &amp; Body</a>
+        <a href="#menu" data-filter="nails">Nail Bar</a>
+        <a href="#builder">Package Builder</a>
+        <a href="#location">Location</a>
+        <a href="#builder" class="btn btn-primary nav-cta">Build Your Session</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-glow hero-glow-one"></div>
+      <div class="hero-glow hero-glow-two"></div>
+      <div class="container hero-grid">
+
+        <div class="hero-copy reveal">
+          <span class="pill">
+            <span class="pill-stars">★★★★★</span>
+            5.0★ Rated Luxury Spa • FM Junction, Police Depot
+          </span>
+
+          <h1>Indulge in Pure <span class="serif-accent">Serenity</span> &amp; Beauty Perfection in Ho.</h1>
+
+          <p class="hero-sub">
+            Discover Ho's most refined sanctuary for full-body massages, clinical facials,
+            luxury acrylic nail artistry and unforgettable bridal pampering packages —
+            thoughtfully curated for the way you want to feel.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#builder" class="btn btn-primary btn-lg">Build Custom Spa Package <span>→</span></a>
+            <a href="#menu" class="btn btn-outline btn-lg">Explore Treatment Menu</a>
+          </div>
+
+          <div class="trust-row">
+            <div class="trust-item">
+              <span class="trust-icon">★</span>
+              <div><strong>5.0★</strong><small>Client Satisfaction</small></div>
+            </div>
+            <div class="trust-item">
+              <span class="trust-icon">◈</span>
+              <div><strong>Private</strong><small>Treatment Suites</small></div>
+            </div>
+            <div class="trust-item">
+              <span class="trust-icon">✧</span>
+              <div><strong>Hygienic</strong><small>Nail &amp; Lash Studio</small></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay">
+          <div class="hero-frame">
+            <img
+              src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=85"
+              alt="Serene luxury spa treatment room with warm candles and soft towels"
+              width="1200" height="1380" decoding="async" loading="eager" />
+          </div>
+          <div class="hero-ring" aria-hidden="true"></div>
+          <div class="glass-card">
+            <span class="glass-icon">✦</span>
+            <div>
+              <strong>Bridal &amp; Self-Care Packages</strong>
+              <small>Available • Ho, Volta Region</small>
+            </div>
+          </div>
+          <div class="rating-chip"><span>★</span> 5.0 <small>Loved in Ho</small></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ TREATMENT MENU ============ -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow"><span class="eyebrow-line"></span> Our Signature Menu <span class="eyebrow-line"></span></span>
+          <h2>Curated Rituals, <em>Beautiful</em> Results</h2>
+          <p>Choose from our most-loved treatments, then build a session that is entirely your own.</p>
+        </div>
+
+        <div class="filter-tabs reveal" id="filterTabs" role="tablist" aria-label="Treatment categories">
+          <button class="tab active" data-filter="all" role="tab" aria-selected="true">All Treatments</button>
+          <button class="tab" data-filter="massage" role="tab" aria-selected="false">Massage &amp; Body</button>
+          <button class="tab" data-filter="facial" role="tab" aria-selected="false">Facials &amp; Skincare</button>
+          <button class="tab" data-filter="nails" role="tab" aria-selected="false">Luxury Nail Bar</button>
+          <button class="tab" data-filter="lashes" role="tab" aria-selected="false">Waxing &amp; Lashes</button>
+        </div>
+
+        <div class="services-grid" id="servicesGrid"></div>
+
+        <div class="menu-foot reveal">
+          <p>Every treatment is delivered with premium products, impeccable hygiene and unhurried attention to detail.</p>
+          <a href="#builder" class="link-arrow">Start building your session <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PACKAGE BUILDER ============ -->
+    <section class="section builder-section" id="builder">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow"><span class="eyebrow-line"></span> Made For You <span class="eyebrow-line"></span></span>
+          <h2>Build Your <em>Custom</em> Spa Session</h2>
+          <p>Select your treatments, choose your ideal time, and send your itemised request straight to our concierge on WhatsApp.</p>
+        </div>
+
+        <div class="builder-card reveal">
+
+          <div class="builder-panel builder-left">
+            <div class="panel-head">
+              <div>
+                <h3>Your Selected Treatments</h3>
+                <p>Tap a service in the menu above to add it here.</p>
+              </div>
+              <span class="count-badge" id="itemCount">0 services</span>
+            </div>
+
+            <div class="selected-list" id="selectedList">
+              <div class="empty-state" id="emptyState">
+                <span class="empty-icon">✧</span>
+                <strong>Your session is waiting</strong>
+                <p>Add treatments from the menu to see your total and duration update instantly.</p>
+                <a href="#menu" class="link-arrow">Browse treatments <span>→</span></a>
+              </div>
+            </div>
+
+            <div class="summary-bar">
+              <div class="summary-stat">
+                <small>Estimated Total</small>
+                <strong id="totalPrice">GHS 0</strong>
+              </div>
+              <div class="summary-divider"></div>
+              <div class="summary-stat">
+                <small>Total Session Time</small>
+                <strong id="totalDuration">0 mins</strong>
+              </div>
+              <button class="clear-btn" id="clearBtn" type="button" hidden>Clear all</button>
+            </div>
+          </div>
+
+          <div class="builder-panel builder-right">
+            <div class="panel-head">
+              <div>
+                <h3>Session Details</h3>
+                <p>We'll confirm availability with you personally.</p>
+              </div>
+            </div>
+
+            <form id="bookingForm" class="booking-form" novalidate>
+              <label class="field">
+                <span>Your Name</span>
+                <input type="text" id="clientName" name="clientName" placeholder="e.g. Ama Serwaa" autocomplete="name" required />
+              </label>
+              <div class="field-row">
+                <label class="field">
+                  <span>Preferred Date</span>
+                  <input type="date" id="preferredDate" name="preferredDate" required />
+                </label>
+                <label class="field">
+                  <span>Preferred Time</span>
+                  <select id="preferredTime" name="preferredTime" required>
+                    <option value="">Select a slot</option>
+                    <option value="9:00 AM – 11:00 AM">9:00 AM – 11:00 AM</option>
+                    <option value="11:00 AM – 1:00 PM">11:00 AM – 1:00 PM</option>
+                    <option value="1:00 PM – 3:00 PM">1:00 PM – 3:00 PM</option>
+                    <option value="3:00 PM – 5:00 PM">3:00 PM – 5:00 PM</option>
+                    <option value="5:00 PM – 7:00 PM">5:00 PM – 7:00 PM</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="form-note">
+                <span>✦</span>
+                Bridal or couples retreat? Add a note in your WhatsApp message and we'll tailor it for you.
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block btn-lg" id="confirmBtn">
+                Confirm Session on WhatsApp <span>→</span>
+              </button>
+              <p class="form-fine">No payment needed now — our concierge will confirm your booking first.</p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BRIDAL / COUPLES SHOWCASE ============ -->
+    <section class="section bridal-section" id="bridal">
+      <div class="container">
+        <div class="bridal-card reveal">
+          <div class="bridal-overlay"></div>
+          <div class="bridal-content">
+            <span class="bridal-badge">✦ VIP EXPERIENCE</span>
+            <span class="eyebrow light"><span class="eyebrow-line"></span> For Your Most Special Moments <span class="eyebrow-line"></span></span>
+            <h2>Bridal Glow &amp;<br /><em>VIP Couples</em> Retreat</h2>
+            <p>A private, unhurried celebration of you — from glowing skin and flawless nails to the calmest, most beautiful moments before the big day.</p>
+            <div class="bridal-perks">
+              <span>Private suite for two</span>
+              <span>Bridal trial &amp; nail art</span>
+              <span>Champagne refreshments</span>
+            </div>
+            <div class="bridal-actions">
+              <a href="#builder" class="btn btn-champagne btn-lg">Design My Bridal Package <span>→</span></a>
+              <a href="https://wa.me/233248478499?text=Hello%20Selabee%20Spa%2C%20I%27d%20like%20to%20enquire%20about%20your%20Bridal%20Glow%20%26%20VIP%20Couples%20Retreat." target="_blank" rel="noopener" class="btn btn-ghost-light btn-lg">Ask Our Concierge</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER / LOCATION ============ -->
+  <footer class="footer" id="location">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <a href="#top" class="brand footer-logo">
+            <span class="brand-mark">✦</span>
+            <span class="brand-name">SELABEE <em>SPA</em></span>
+          </a>
+          <p>Ho's destination for considered luxury — where expert care, beautiful detail and quiet calm come together.</p>
+          <div class="footer-social">
+            <a href="https://wa.me/233248478499" target="_blank" rel="noopener" aria-label="WhatsApp">✆</a>
+            <a href="tel:+233248478499" aria-label="Call us">☏</a>
+            <a href="#location" aria-label="Location">◈</a>
+          </div>
+        </div>
+
+        <div class="footer-col location-col">
+          <h4>Find Us</h4>
+          <div class="location-card">
+            <span class="location-icon">◈</span>
+            <div>
+              <strong>FM Junction, Police Depot</strong>
+              <span>Ho, Volta Region, Ghana</span>
+              <small>Easy to find • Private, secure setting</small>
+            </div>
+          </div>
+          <a href="https://wa.me/233248478499" target="_blank" rel="noopener" class="btn btn-primary btn-block">Chat With Us on WhatsApp →</a>
+          <a href="tel:+233248478499" class="footer-phone">024 847 8499</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="#menu">Treatment Menu</a>
+          <a href="#builder">Package Builder</a>
+          <a href="#menu" data-filter="nails">Nail Bar</a>
+          <a href="#menu" data-filter="massage">Spa &amp; Body</a>
+          <a href="#bridal">Bridal &amp; Couples</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Opening Hours</h4>
+          <p class="hours-row"><span>Mon – Fri</span><strong>9:00 – 19:00</strong></p>
+          <p class="hours-row"><span>Saturday</span><strong>9:00 – 18:00</strong></p>
+          <p class="hours-row"><span>Sunday</span><strong>By appointment</strong></p>
+          <p class="hours-note">✦ Appointments recommended for your private suite.</p>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Selabee Spa. All rights reserved.</p>
+        <p>Crafted with care in Ho, Volta Region, Ghana.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ FLOATING WHATSAPP CONCIERGE ============ -->
+  <a class="wa-float" href="https://wa.me/233248478499?text=Hello%20Selabee%20Spa%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" aria-label="Chat with Selabee Spa on WhatsApp">
+    <span class="wa-pulse"></span>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 .2C5.9.2 1 5.1 1 11.2c0 1.9.5 3.8 1.4 5.5L.2 23.8l7.3-1.9a11.1 11.1 0 0 0 5.5 1.4h.1c6.1 0 11-4.9 11-11 0-2.9-1.1-5.7-3.1-7.8zm-8.5 17h-.1a9.3 9.3 0 0 1-4.7-1.3l-.3-.2-4.3 1.1 1.2-4.2-.2-.4a9.2 9.2 0 0 1-1.4-4.9c0-5.1 4.1-9.2 9.2-9.2 2.5 0 4.8 1 6.5 2.7a9.1 9.1 0 0 1 2.7 6.5c0 5.1-4.1 9.2-9.2 9.2zm5-6.9c-.3-.1-1.7-.9-2-1s-.5-.1-.7.2-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.5-.6c.1-.1.2-.3.3-.5s0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.4 1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.7-.4z"/></svg>
+    <span class="wa-label">Concierge</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
